@@ -6,4 +6,5 @@ routes:
   - route: climate.data.gov
   - route: dashboard.data.gov
   # - route: federation.data.gov
+  - route: strategy.data.gov
   - route: www.data.gov
